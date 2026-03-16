@@ -1,5 +1,11 @@
 ---
-title: "CRITTERS project website"
+title: "CRITTERS: Climate, Resource, and Image Tracking in Tiny, Ecologically Representative Systems"
 ---
+
+CRITTERS is an experiment conservation and ecology lab at the University of Melbourne, located at Burnley Campus. CRITTERS is an automated high-throughput microcosm system with benchtop temperature and food control for micro-organisms, allowing us to test population and habitat models.
+
+![CRITTERS system](images/IMG_9961.JPG){width="845"}
+
+![CRITTERS experimental setup](images/IMG_5837.JPG)
 
 Parameciums

@@ -1,0 +1,7 @@
+---
+title: "CRITTERS Resources"
+---
+
+A pre-print describing the CRITTERS system is available here: [EcoEvorvix](https://doi.org/10.32942/X28S9F)
+
+![](images/broth.JPG){width="1112"}

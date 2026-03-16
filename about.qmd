@@ -1,9 +1,15 @@
 ---
-title: "About"
+title: "About CRITTERS"
 ---
 
-About this site
+The CRITTERS Team includes:
 
-```{r}
-1 + 1
-```
+-   Mick McCarthy, *Primary Investigator*
+
+-   Eleanor Stern, *PhD Candidate*
+
+-   Saoirse Kelleher, *Post-Doctoral Researcher*
+
+-   Erik Alonso Brust, *Research Assistant*
+
+![Team CRITTERS (Eleanor Stern, Saoirse Kelleher, Mick McCarthy)](images/assembly_line.JPG){alt="Team CRITTERS" width="855"}

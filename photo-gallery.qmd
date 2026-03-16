@@ -1,0 +1,11 @@
+---
+title: "Photo Gallery"
+---
+
+![Paramecium caudatum](images/IMG_0129.JPG)
+
+![Darkroom experiment](images/epxeriment%20pic.JPG)
+
+![CRITTERS system](images/thumbnail_IMG_5223.jpg)
+
+![Lab rats](images/lab%20work.JPG)

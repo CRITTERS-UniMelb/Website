@@ -2,15 +2,36 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "CRITTERS project website",
+    "title": "CRITTERS: Climate, Resource, and Image Tracking in Tiny, Ecologically Representative Systems",
     "section": "",
-    "text": "Parameciums"
+    "text": "CRITTERS is an experiment conservation and ecology lab at the University of Melbourne, located at Burnley Campus. CRITTERS is an automated high-throughput microcosm system with benchtop temperature and food control for micro-organisms, allowing us to test population and habitat models.\n\n\n\nCRITTERS system\n\n\n\n\n\nCRITTERS experimental setup\n\n\nParameciums"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "About CRITTERS",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "The CRITTERS Team includes:\n\nMick McCarthy, Primary Investigator\nEleanor Stern, PhD Candidate\nSaoirse Kelleher, Post-Doctoral Researcher\nErik Alonso Brust, Research Assistant\n\n\n\n\nTeam CRITTERS (Eleanor Stern, Saoirse Kelleher, Mick McCarthy)"
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "CRITTERS Resources",
+    "section": "",
+    "text": "A pre-print describing the CRITTERS system is available here: EcoEvorvix"
+  },
+  {
+    "objectID": "photo-gallery.html",
+    "href": "photo-gallery.html",
+    "title": "Photo Gallery",
+    "section": "",
+    "text": "Paramecium caudatum\n\n\n\n\n\nDarkroom experiment\n\n\n\n\n\nCRITTERS system\n\n\n\n\n\nLab rats"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Our Research",
+    "section": "",
+    "text": "Population Models\n\n\nSpecies Distribution Model Testing\n\n\nOccupancy Model Testing"
   }
 ]
